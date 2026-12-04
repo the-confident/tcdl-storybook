@@ -1,0 +1,735 @@
+{
+  "v": 0,
+  "components": {
+    "brand-colours": {
+      "id": "brand-colours",
+      "name": "Colours",
+      "path": "./stories/00-brand/colours/colours.stories.jsx",
+      "jsDocTags": {},
+      "error": {
+        "name": "No component found",
+        "message": "We could not detect the component from your story file. Specify meta.component.\n> 1 | export default {\n    | ^\n  2 |   title: 'Brand/Colours',\n  3 |   parameters: {},\n  4 |   args: {},\n\n./stories/00-brand/colours/colours.stories.jsx:\nexport default {\n  title: 'Brand/Colours',\n  parameters: {},\n  args: {},\n};\n\nexport const Default = {\n  render: () => (\n    <div className=\"tcdl-ds tcdl-ds--colours container padding-all\">\n\n      <section>\n\n        <h2>Brand Colours</h2>\n        <p>Brand colours are used for the primary elements of the design system, such as the main background and key interactive components.</p>\n        <div className=\"grid grid--gap-large grid--size-quarters\">\n\n          <div>\n            <div className=\"ds-tile\" style={{ backgroundColor: 'var(--tcdl-color-brand)' }}>\n            </div>\n            <p>Brand: Navy</p>\n          </div>\n          <div>\n            <div className=\"ds-tile\" style={{ backgroundColor: 'var(--tcdl-color-brand-light)' }}>\n            </div>\n            <p>Brand: Navy (Light)</p>\n          </div>\n          <div>\n            <div className=\"ds-tile\" style={{ backgroundColor: 'var(--tcdl-color-brand-dark)' }}>\n            </div>\n            <p>Brand: Navy (Dark)</p>\n          </div>\n\n        </div>\n      </section>\n\n      <section>\n        <h2>Accent Colours</h2>\n        <p>Accent colours are used very sparingly to draw attention to specific elements.</p>\n        <div className=\"grid grid--gap-large grid--size-quarters\">\n          <div>\n            <div className=\"ds-tile\" style={{ backgroundColor: 'var(--tcdl-color-accent)' }}>\n            </div>\n            <p>Accent: Red</p>\n          </div>\n          <div>\n            <div className=\"ds-tile\" style={{ backgroundColor: 'var(--tcdl-color-accent-light)' }}>\n            </div>\n            <p>Accent: Red (Light)</p>\n          </div>\n          <div>\n            <div className=\"ds-tile\" style={{ backgroundColor: 'var(--tcdl-color-accent-dark)' }}>\n            </div>\n            <p>Accent: Red (Dark)</p>\n          </div>\n\n        </div>\n      </section>\n\n      <section>\n        <h2>Neutral Colours</h2>\n        <p>Neutral colours are used for backgrounds, borders, and text that should not draw too much attention.</p>\n        <div className=\"grid grid--gap-large grid--size-quarters\">\n\n          <div>\n            <div className=\"ds-tile\" style={{ backgroundColor: 'var(--tcdl-color-white)' }}>\n            </div>\n            <p>White</p>\n          </div>\n\n          <div>\n            <div className=\"ds-tile\" style={{ backgroundColor: 'var(--tcdl-color-neutral-lightest)' }}>\n            </div>\n            <p>NeutralLightest</p>\n          </div>\n\n          <div>\n            <div className=\"ds-tile\" style={{ backgroundColor: 'var(--tcdl-color-neutral-lighter)' }}>\n            </div>\n            <p>NeutralLighter</p>\n          </div>\n\n          <div>\n            <div className=\"ds-tile\" style={{ backgroundColor: 'var(--tcdl-color-neutral-light)' }}>\n            </div>\n            <p>NeutralLight</p>\n          </div>\n\n          <div>\n            <div className=\"ds-tile\" style={{ backgroundColor: 'var(--tcdl-color-neutral)' }}>\n            </div>\n            <p>Neutral</p>\n          </div>\n\n          <div>\n            <div className=\"ds-tile\" style={{ backgroundColor: 'var(--tcdl-color-neutral-dark)' }}>\n            </div>\n            <p>NeutralDark</p>\n          </div>\n\n          <div>\n            <div className=\"ds-tile\" style={{ backgroundColor: 'var(--tcdl-color-neutral-darker)' }}>\n            </div>\n            <p>NeutralDarker</p>\n          </div>\n\n          <div>\n            <div className=\"ds-tile\" style={{ backgroundColor: 'var(--tcdl-color-neutral-darkest)' }}>\n            </div>\n            <p>NeutralDarkest</p>\n          </div>\n\n          <div>\n            <div className=\"ds-tile\" style={{ backgroundColor: 'var(--tcdl-color-black)' }}>\n            </div>\n            <p>Black: Black</p>\n          </div>\n\n        </div>\n      </section>\n    </div>\n  ),\n};\n"
+      },
+      "stories": [
+        {
+          "id": "brand-colours--default",
+          "name": "Default",
+          "snippet": "const Default = () => (\n  <div className=\"tcdl-ds tcdl-ds--colours container padding-all\">\n\n    <section>\n\n      <h2>Brand Colours</h2>\n      <p>Brand colours are used for the primary elements of the design system, such as the main background and key interactive components.</p>\n      <div className=\"grid grid--gap-large grid--size-quarters\">\n\n        <div>\n          <div className=\"ds-tile\" style={{ backgroundColor: 'var(--tcdl-color-brand)' }}>\n          </div>\n          <p>Brand: Navy</p>\n        </div>\n        <div>\n          <div className=\"ds-tile\" style={{ backgroundColor: 'var(--tcdl-color-brand-light)' }}>\n          </div>\n          <p>Brand: Navy (Light)</p>\n        </div>\n        <div>\n          <div className=\"ds-tile\" style={{ backgroundColor: 'var(--tcdl-color-brand-dark)' }}>\n          </div>\n          <p>Brand: Navy (Dark)</p>\n        </div>\n\n      </div>\n    </section>\n\n    <section>\n      <h2>Accent Colours</h2>\n      <p>Accent colours are used very sparingly to draw attention to specific elements.</p>\n      <div className=\"grid grid--gap-large grid--size-quarters\">\n        <div>\n          <div className=\"ds-tile\" style={{ backgroundColor: 'var(--tcdl-color-accent)' }}>\n          </div>\n          <p>Accent: Red</p>\n        </div>\n        <div>\n          <div className=\"ds-tile\" style={{ backgroundColor: 'var(--tcdl-color-accent-light)' }}>\n          </div>\n          <p>Accent: Red (Light)</p>\n        </div>\n        <div>\n          <div className=\"ds-tile\" style={{ backgroundColor: 'var(--tcdl-color-accent-dark)' }}>\n          </div>\n          <p>Accent: Red (Dark)</p>\n        </div>\n\n      </div>\n    </section>\n\n    <section>\n      <h2>Neutral Colours</h2>\n      <p>Neutral colours are used for backgrounds, borders, and text that should not draw too much attention.</p>\n      <div className=\"grid grid--gap-large grid--size-quarters\">\n\n        <div>\n          <div className=\"ds-tile\" style={{ backgroundColor: 'var(--tcdl-color-white)' }}>\n          </div>\n          <p>White</p>\n        </div>\n\n        <div>\n          <div className=\"ds-tile\" style={{ backgroundColor: 'var(--tcdl-color-neutral-lightest)' }}>\n          </div>\n          <p>NeutralLightest</p>\n        </div>\n\n        <div>\n          <div className=\"ds-tile\" style={{ backgroundColor: 'var(--tcdl-color-neutral-lighter)' }}>\n          </div>\n          <p>NeutralLighter</p>\n        </div>\n\n        <div>\n          <div className=\"ds-tile\" style={{ backgroundColor: 'var(--tcdl-color-neutral-light)' }}>\n          </div>\n          <p>NeutralLight</p>\n        </div>\n\n        <div>\n          <div className=\"ds-tile\" style={{ backgroundColor: 'var(--tcdl-color-neutral)' }}>\n          </div>\n          <p>Neutral</p>\n        </div>\n\n        <div>\n          <div className=\"ds-tile\" style={{ backgroundColor: 'var(--tcdl-color-neutral-dark)' }}>\n          </div>\n          <p>NeutralDark</p>\n        </div>\n\n        <div>\n          <div className=\"ds-tile\" style={{ backgroundColor: 'var(--tcdl-color-neutral-darker)' }}>\n          </div>\n          <p>NeutralDarker</p>\n        </div>\n\n        <div>\n          <div className=\"ds-tile\" style={{ backgroundColor: 'var(--tcdl-color-neutral-darkest)' }}>\n          </div>\n          <p>NeutralDarkest</p>\n        </div>\n\n        <div>\n          <div className=\"ds-tile\" style={{ backgroundColor: 'var(--tcdl-color-black)' }}>\n          </div>\n          <p>Black: Black</p>\n        </div>\n\n      </div>\n    </section>\n  </div>\n);"
+        }
+      ],
+      "docs": {
+        "brand-colours--about-this-component": {
+          "id": "brand-colours--about-this-component",
+          "name": "About this Component",
+          "path": "./stories/00-brand/colours/Colours.mdx",
+          "title": "Brand/Colours",
+          "content": "import { Meta, Canvas } from '@storybook/addon-docs/blocks';\nimport * as ColourStories from './colours.stories';\n\n<Meta of={ColourStories} name=\"About this Component\" />\n\n# Colours\n\nColours are defined as CSS custom properties on `:root`, so they can be used in any component. For example, set a component's background with `background-color: var(--tcdl-color-brand);`.\n\n## Palette\n\n<Canvas of={ColourStories.Default} />\n\n## Tokens\n\n<table>\n\t<thead>\n\t\t<tr><th>Role</th><th>Token</th><th>Hex</th><th>RGB</th><th>HSL</th></tr>\n\t</thead>\n\t<tbody>\n\t\t<tr><td>Black</td><td><code>--tcdl-color-black</code></td><td><code>#000000</code></td><td><code>rgb(0, 0, 0)</code></td><td><code>hsl(0deg 0% 0%)</code></td></tr>\n\t\t<tr><td>White</td><td><code>--tcdl-color-white</code></td><td><code>#ffffff</code></td><td><code>rgb(255, 255, 255)</code></td><td><code>hsl(0deg 0% 100%)</code></td></tr>\n\t\t<tr><td>Brand: Navy</td><td><code>--tcdl-color-brand</code></td><td><code>#123456</code></td><td><code>rgb(18, 52, 86)</code></td><td><code>hsl(210deg 65.4% 20.4%)</code></td></tr>\n\t\t<tr><td>Brand: Navy (Light)</td><td><code>--tcdl-color-brand-light</code></td><td><code>#2466a8</code></td><td><code>rgb(36, 102, 168)</code></td><td><code>hsl(210deg 64.7% 40%)</code></td></tr>\n\t\t<tr><td>Brand: Navy (Dark)</td><td><code>--tcdl-color-brand-dark</code></td><td><code>#091a2a</code></td><td><code>rgb(9, 26, 42)</code></td><td><code>hsl(209.1deg 64.7% 10%)</code></td></tr>\n\t\t<tr><td>Accent: Red</td><td><code>--tcdl-color-accent</code></td><td><code>#eb0032</code></td><td><code>rgb(235, 0, 50)</code></td><td><code>hsl(347.2deg 100% 46.1%)</code></td></tr>\n\t\t<tr><td>Accent: Red (Light)</td><td><code>--tcdl-color-accent-light</code></td><td><code>#f47171</code></td><td><code>rgb(244, 113, 113)</code></td><td><code>hsl(0deg 85.6% 70%)</code></td></tr>\n\t\t<tr><td>Accent: Red (Dark)</td><td><code>--tcdl-color-accent-dark</code></td><td><code>#bd0f0f</code></td><td><code>rgb(189, 15, 15)</code></td><td><code>hsl(0deg 85.3% 40%)</code></td></tr>\n\t\t<tr><td>Neutral Lightest</td><td><code>--tcdl-color-neutral-lightest</code></td><td><code>#ededed</code></td><td><code>rgb(237, 237, 237)</code></td><td><code>hsl(0deg 0% 92.9%)</code></td></tr>\n\t\t<tr><td>Neutral Lighter</td><td><code>--tcdl-color-neutral-lighter</code></td><td><code>#bdbdbd</code></td><td><code>rgb(189, 189, 189)</code></td><td><code>hsl(0deg 0% 74.1%)</code></td></tr>\n\t\t<tr><td>Neutral Light</td><td><code>--tcdl-color-neutral-light</code></td><td><code>#8e8e8e</code></td><td><code>rgb(142, 142, 142)</code></td><td><code>hsl(0deg 0% 55.7%)</code></td></tr>\n\t\t<tr><td>Neutral</td><td><code>--tcdl-color-neutral</code></td><td><code>#505050</code></td><td><code>rgb(80, 80, 80)</code></td><td><code>hsl(0deg 0% 31.4%)</code></td></tr>\n\t\t<tr><td>Neutral Dark</td><td><code>--tcdl-color-neutral-dark</code></td><td><code>#404040</code></td><td><code>rgb(64, 64, 64)</code></td><td><code>hsl(0deg 0% 25.1%)</code></td></tr>\n\t\t<tr><td>Neutral Darker</td><td><code>--tcdl-color-neutral-darker</code></td><td><code>#303030</code></td><td><code>rgb(48, 48, 48)</code></td><td><code>hsl(0deg 0% 18.8%)</code></td></tr>\n\t\t<tr><td>Neutral Darkest</td><td><code>--tcdl-color-neutral-darkest</code></td><td><code>#202020</code></td><td><code>rgb(32, 32, 32)</code></td><td><code>hsl(0deg 0% 12.5%)</code></td></tr>\n\t</tbody>\n</table>\n\nBrand colours are used for primary elements such as main backgrounds and key interactive components. Use accent colours sparingly to draw attention to specific details. The light and dark variants of each give you hover, active and contrast states without introducing new hues. Neutral colours work well for backgrounds, borders and text that should not compete with the brand or accent colours.\n",
+          "summary": "# Colours Colours are defined as CSS custom properties on `:root`, so they can be used in ..."
+        }
+      }
+    },
+    "brand-fonts": {
+      "id": "brand-fonts",
+      "name": "Fonts",
+      "path": "./stories/00-brand/fonts/fonts.stories.jsx",
+      "jsDocTags": {},
+      "error": {
+        "name": "No component found",
+        "message": "We could not detect the component from your story file. Specify meta.component.\n   6 | };\n   7 |\n>  8 | export default {\n     | ^\n   9 |   title: 'Brand/Fonts',\n  10 | };\n  11 |\n\n./stories/00-brand/fonts/fonts.stories.jsx:\nconst labelStyle = {\n  fontFamily: 'var(--tcdl-font-body)',\n  fontSize: '0.875rem',\n  fontWeight: 600,\n  margin: '0 0 1rem',\n};\n\nexport default {\n  title: 'Brand/Fonts',\n};\n\nexport const Specimens = {\n  render: () => (\n    <div className=\"tcdl-ds tcdl-ds--fonts container padding-all\">\n      <section aria-labelledby=\"cormorant-specimen\">\n        <p id=\"cormorant-specimen\" style={labelStyle}>Cormorant</p>\n        <p style={{\n          fontFamily: 'var(--tcdl-font-display)',\n          fontSize: '4rem',\n          lineHeight: 1,\n          margin: '0 0 1rem',\n        }}>\n          Design Systems that scale.\n        </p>\n        <p style={{\n          fontFamily: 'var(--tcdl-font-display)',\n          fontSize: '1rem',\n          margin: 0,\n        }}>\n          ABCDEFGHIJKLMNOPQRSTUVWXYZ · abcdefghijklmnopqrstuvwxyz · 0123456789\n        </p>\n      </section>\n\n      <section aria-labelledby=\"cabin-specimen\">\n        <p id=\"cabin-specimen\" style={labelStyle}>Cabin</p>\n        <p style={{\n          fontFamily: 'var(--tcdl-font-body)',\n          fontSize: '4rem',\n          lineHeight: 1.1,\n          margin: '0 0 1rem',\n        }}>\n          Keep consistency.\n        </p>\n        <p style={{\n          fontFamily: 'var(--tcdl-font-body)',\n          fontSize: '1rem',\n          margin: 0,\n        }}>\n          ABCDEFGHIJKLMNOPQRSTUVWXYZ · abcdefghijklmnopqrstuvwxyz · 0123456789\n        </p>\n      </section>\n\n      <section aria-labelledby=\"jetbrains-mono-specimen\">\n        <p id=\"jetbrains-mono-specimen\" style={labelStyle}>JetBrains Mono</p>\n        <p style={{\n          fontFamily: 'var(--tcdl-font-mono)',\n          fontSize: '1.5rem',\n          lineHeight: 1.4,\n          margin: '0 0 1rem',\n        }}>\n          const design = 'systems';\n        </p>\n        <p style={{\n          fontFamily: 'var(--tcdl-font-mono)',\n          fontSize: '1rem',\n          margin: 0,\n        }}>\n          ABCDEFGHIJKLMNOPQRSTUVWXYZ · abcdefghijklmnopqrstuvwxyz · 0123456789\n        </p>\n      </section>\n    </div>\n  ),\n};"
+      },
+      "stories": [
+        {
+          "id": "brand-fonts--specimens",
+          "name": "Specimens",
+          "snippet": "const Specimens = () => (\n  <div className=\"tcdl-ds tcdl-ds--fonts container padding-all\">\n    <section aria-labelledby=\"cormorant-specimen\">\n      <p id=\"cormorant-specimen\" style={labelStyle}>Cormorant</p>\n      <p style={{\n        fontFamily: 'var(--tcdl-font-display)',\n        fontSize: '4rem',\n        lineHeight: 1,\n        margin: '0 0 1rem',\n      }}>\n        Design Systems that scale.\n      </p>\n      <p style={{\n        fontFamily: 'var(--tcdl-font-display)',\n        fontSize: '1rem',\n        margin: 0,\n      }}>\n        ABCDEFGHIJKLMNOPQRSTUVWXYZ · abcdefghijklmnopqrstuvwxyz · 0123456789\n      </p>\n    </section>\n\n    <section aria-labelledby=\"cabin-specimen\">\n      <p id=\"cabin-specimen\" style={labelStyle}>Cabin</p>\n      <p style={{\n        fontFamily: 'var(--tcdl-font-body)',\n        fontSize: '4rem',\n        lineHeight: 1.1,\n        margin: '0 0 1rem',\n      }}>\n        Keep consistency.\n      </p>\n      <p style={{\n        fontFamily: 'var(--tcdl-font-body)',\n        fontSize: '1rem',\n        margin: 0,\n      }}>\n        ABCDEFGHIJKLMNOPQRSTUVWXYZ · abcdefghijklmnopqrstuvwxyz · 0123456789\n      </p>\n    </section>\n\n    <section aria-labelledby=\"jetbrains-mono-specimen\">\n      <p id=\"jetbrains-mono-specimen\" style={labelStyle}>JetBrains Mono</p>\n      <p style={{\n        fontFamily: 'var(--tcdl-font-mono)',\n        fontSize: '1.5rem',\n        lineHeight: 1.4,\n        margin: '0 0 1rem',\n      }}>\n        const design = 'systems';\n      </p>\n      <p style={{\n        fontFamily: 'var(--tcdl-font-mono)',\n        fontSize: '1rem',\n        margin: 0,\n      }}>\n        ABCDEFGHIJKLMNOPQRSTUVWXYZ · abcdefghijklmnopqrstuvwxyz · 0123456789\n      </p>\n    </section>\n  </div>\n);"
+        }
+      ],
+      "docs": {
+        "brand-fonts--about-this-component": {
+          "id": "brand-fonts--about-this-component",
+          "name": "About this Component",
+          "path": "./stories/00-brand/fonts/fonts.mdx",
+          "title": "Brand/Fonts",
+          "content": "import { Meta, Canvas } from '@storybook/addon-docs/blocks';\nimport * as FontStories from './fonts.stories';\n\n<Meta of={FontStories} name=\"About this Component\" />\n\n# Fonts\n\nThe design system uses Cormorant for display text, Cabin for body text, and JetBrains Mono for code. These font families are available through the `--tcdl-font-display`, `--tcdl-font-body`, and `--tcdl-font-mono` CSS custom properties.\n\n## Specimens\n\n<Canvas of={FontStories.Specimens} />",
+          "summary": "# Fonts The design system uses Cormorant for display text, Cabin for body text, and JetBra..."
+        }
+      }
+    },
+    "brand-headings": {
+      "id": "brand-headings",
+      "name": "Heading",
+      "path": "./stories/00-brand/headings/Heading.stories.jsx",
+      "jsDocTags": {},
+      "reactDocgen": {
+        "description": "",
+        "methods": [],
+        "displayName": "Heading",
+        "definedInFile": "/var/www/html/stories/00-brand/headings/Heading.jsx",
+        "actualName": "Heading",
+        "exportName": "Heading",
+        "props": {
+          "headingLevel": {
+            "defaultValue": {
+              "value": "'h2'",
+              "computed": false
+            },
+            "description": "",
+            "type": {
+              "name": "union",
+              "value": [
+                {
+                  "name": "string"
+                },
+                {
+                  "name": "elementType"
+                }
+              ]
+            },
+            "required": false
+          },
+          "children": {
+            "description": "",
+            "type": {
+              "name": "node"
+            },
+            "required": true
+          },
+          "className": {
+            "description": "",
+            "type": {
+              "name": "string"
+            },
+            "required": false
+          }
+        }
+      },
+      "stories": [
+        {
+          "id": "brand-headings--default",
+          "name": "Default",
+          "snippet": "const Default = () => <Heading headingLevel=\"h1\">Default Heading Style</Heading>;"
+        },
+        {
+          "id": "brand-headings--semantic-levels",
+          "name": "Semantic Levels",
+          "snippet": "const SemanticLevels = () => (\n  <div className=\"tcdl-ds tcdl-ds--headings container padding-all\">\n    <h1>h1: Heading Level 1</h1>\n    <h2>h2: Heading Level 2</h2>\n    <h3>h3: Heading Level 3</h3>\n    <h4>h4: Heading Level 4</h4>\n    <h5>h5: Heading Level 5</h5>\n    <h6>h6: Heading Level 6</h6>\n  </div>\n);"
+        },
+        {
+          "id": "brand-headings--cross-sized",
+          "name": "Cross Sized",
+          "snippet": "const CrossSized = () => (\n  <div className=\"tcdl-ds tcdl-ds--headings container\">\n    <Heading headingLevel=\"h2\" className=\"heading heading--xxl\">A h2 heading, which uses the h1 visual style</Heading>\n    <Heading headingLevel=\"h2\" className=\"heading heading--xl\">A h2 heading, which uses the h2 visual style</Heading>\n    <Heading headingLevel=\"h2\" className=\"heading heading--lg\">A h2 heading, which uses the h3 visual style</Heading>\n    <Heading headingLevel=\"h2\" className=\"heading heading--md\">A h2 heading, which uses the h4 visual style</Heading>\n    <Heading headingLevel=\"h2\" className=\"heading heading--sm\">A h2 heading, which uses the h5 visual style</Heading>\n    <Heading headingLevel=\"h2\" className=\"heading heading--xs\">A h2 heading, which uses the h6 visual style</Heading>\n  </div>\n);"
+        }
+      ],
+      "import": "import { Heading } from 'tcdl-ds';",
+      "docs": {
+        "brand-headings--about-this-component": {
+          "id": "brand-headings--about-this-component",
+          "name": "About this Component",
+          "path": "./stories/00-brand/headings/Heading.mdx",
+          "title": "Brand/Headings",
+          "content": "import { Meta, Canvas, Controls } from '@storybook/addon-docs/blocks';\nimport * as HeadingStories from './Heading.stories';\n\n<Meta of={HeadingStories} name=\"About this Component\" />\n\n# Headings\n\nOur headings use Cormorant at a bold weight, with a line height of 1.2.\n\nUse semantic HTML heading elements, from `<h1>` to `<h6>`, to describe the structure of a page. Use the `heading` class with a size modifier to control the visual size of each heading.\n\n<table>\n  <thead>\n    <tr>\n      <th>Class</th>\n      <th>Mobile</th>\n      <th>Desktop</th>\n      <th>Matches</th>\n    </tr>\n  </thead>\n  <tbody>\n    <tr><td><code>heading--xxl</code></td><td>3.21rem</td><td>4.18rem</td><td><code>h1</code></td></tr>\n    <tr><td><code>heading--xl</code></td><td>2.47rem</td><td>3.21rem</td><td><code>h2</code></td></tr>\n    <tr><td><code>heading--lg</code></td><td>1.90rem</td><td>2.47rem</td><td><code>h3</code></td></tr>\n    <tr><td><code>heading--md</code></td><td>1.46rem</td><td>1.90rem</td><td><code>h4</code></td></tr>\n    <tr><td><code>heading--sm</code></td><td>1.13rem</td><td>1.13rem</td><td><code>h5</code></td></tr>\n    <tr><td><code>heading--xs</code></td><td>0.98rem</td><td>0.98rem</td><td><code>h6</code></td></tr>\n  </tbody>\n</table>\n\nThe mobile and desktop values show the minimum and maximum sizes set by the responsive font-size tokens. h5 and h6 use static font-size tokens, so their sizes remain the same across viewport widths.\n\nThe semantic level and visual size can be different when the document structure requires it. For example, use `<h2 class=\"heading heading--lg\">Section heading</h2>` for an h2 that has the visual size of an h3.\n\n## Default\n\nThe `className` prop is optional. When it is not passed, the rendered element has no `class` attribute and takes its size from the element, for example `<h1>`.\n\n<Canvas of={HeadingStories.Default} />\n\nUse the controls below to change the text, heading level and visual size.\n\n<Controls of={HeadingStories.Default} />\n\n## Semantic levels\n\nWhen the semantic level and visual size should be the same, the classes can be omitted, such as `<h2>Section heading</h2>`. Each element has a default size.\n\n<Canvas of={HeadingStories.SemanticLevels} />\n\n## Cross-sized headings\n\nUse a semantic heading element with a different `heading--*` size class when the document structure requires it. This keeps the rendered HTML meaningful while allowing the design to match the surrounding content.\n\n<Canvas of={HeadingStories.CrossSized} />\n",
+          "summary": "# Headings Our headings use Cormorant at a bold weight, with a line height of 1.2. Use sem..."
+        }
+      }
+    },
+    "brand-text": {
+      "id": "brand-text",
+      "name": "Text",
+      "path": "./stories/00-brand/text/text.stories.jsx",
+      "jsDocTags": {},
+      "error": {
+        "name": "No component found",
+        "message": "We could not detect the component from your story file. Specify meta.component.\n> 1 | export default {\n    | ^\n  2 |   title: 'Brand/Text',\n  3 | };\n  4 |\n\n./stories/00-brand/text/text.stories.jsx:\nexport default {\n  title: 'Brand/Text',\n};\n\nexport const Default = {\n  render: () => (\n    <div className=\"tcdl-ds tcdl-ds--text container padding-all\">\n      <section>\n        <h2>Paragraphs</h2>\n        <p>\n          Clear, well-structured paragraphs make information easier to read.\n          Body copy uses the design system's default font, colour and line height.\n        </p>\n        <p>\n          Use a new paragraph when the subject changes or a longer explanation\n          needs a natural pause. Keep sentences direct and give each paragraph\n          one clear purpose.\n        </p>\n      </section>\n\n      <section>\n        <h2>Blockquote</h2>\n        <blockquote>\n          <p>\n            Amazing work. If you need a design system re-architected, go talk to The Confident.\n          </p>\n          <cite>Alex Sturtivant, Royal Borough of Greenwich</cite>\n        </blockquote>\n      </section>\n\n      <section>\n        <h2>Table</h2>\n        <table>\n          <thead>\n            <tr>\n              <th>Design System Version</th>\n              <th>Publication Date</th>\n            </tr>\n          </thead>\n          <tbody>\n            <tr>\n              <td>\n                <p>The Confident Design System v1.0.0</p>\n              </td>\n              <td>17th May 2024</td>\n            </tr>\n            <tr>\n              <td>\n                <p>The Confident Design System v1.1.0</p>\n              </td>\n              <td>17th May 2024</td>\n            </tr>\n            <tr>\n              <td>\n                <p>The Confident Design System v2.0.0</p>\n              </td>\n              <td>17th May 2024</td>\n            </tr>\n          </tbody>\n        </table>\n      </section>\n\n      <section>\n        <h2>Lists</h2>\n        <h3>Unordered list</h3>\n        <ul>\n          <li>Use when the order of items does not matter.</li>\n          <li>Keep list items parallel and concise.</li>\n          <li>Use sentence case and consistent punctuation.</li>\n        </ul>\n\n        <h3>Ordered list</h3>\n        <ol>\n          <li>Gather the information you need.</li>\n          <li>Complete the form with your details.</li>\n          <li>Submit the form and wait for confirmation.</li>\n        </ol>\n      </section>\n    </div>\n  ),\n};"
+      },
+      "stories": [
+        {
+          "id": "brand-text--default",
+          "name": "Default",
+          "snippet": "const Default = () => (\n  <div className=\"tcdl-ds tcdl-ds--text container padding-all\">\n    <section>\n      <h2>Paragraphs</h2>\n      <p>\n        Clear, well-structured paragraphs make information easier to read.\n        Body copy uses the design system's default font, colour and line height.\n      </p>\n      <p>\n        Use a new paragraph when the subject changes or a longer explanation\n        needs a natural pause. Keep sentences direct and give each paragraph\n        one clear purpose.\n      </p>\n    </section>\n\n    <section>\n      <h2>Blockquote</h2>\n      <blockquote>\n        <p>\n          Amazing work. If you need a design system re-architected, go talk to The Confident.\n        </p>\n        <cite>Alex Sturtivant, Royal Borough of Greenwich</cite>\n      </blockquote>\n    </section>\n\n    <section>\n      <h2>Table</h2>\n      <table>\n        <thead>\n          <tr>\n            <th>Design System Version</th>\n            <th>Publication Date</th>\n          </tr>\n        </thead>\n        <tbody>\n          <tr>\n            <td>\n              <p>The Confident Design System v1.0.0</p>\n            </td>\n            <td>17th May 2024</td>\n          </tr>\n          <tr>\n            <td>\n              <p>The Confident Design System v1.1.0</p>\n            </td>\n            <td>17th May 2024</td>\n          </tr>\n          <tr>\n            <td>\n              <p>The Confident Design System v2.0.0</p>\n            </td>\n            <td>17th May 2024</td>\n          </tr>\n        </tbody>\n      </table>\n    </section>\n\n    <section>\n      <h2>Lists</h2>\n      <h3>Unordered list</h3>\n      <ul>\n        <li>Use when the order of items does not matter.</li>\n        <li>Keep list items parallel and concise.</li>\n        <li>Use sentence case and consistent punctuation.</li>\n      </ul>\n\n      <h3>Ordered list</h3>\n      <ol>\n        <li>Gather the information you need.</li>\n        <li>Complete the form with your details.</li>\n        <li>Submit the form and wait for confirmation.</li>\n      </ol>\n    </section>\n  </div>\n);"
+        }
+      ],
+      "docs": {
+        "brand-text--about-this-component": {
+          "id": "brand-text--about-this-component",
+          "name": "About this Component",
+          "path": "./stories/00-brand/text/text.mdx",
+          "title": "Brand/Text",
+          "content": "import { Meta, Canvas } from '@storybook/addon-docs/blocks';\nimport * as TextStories from './text.stories';\n\n<Meta of={TextStories} name=\"About this Component\" />\n\n# Text\n\nThese examples show how common content elements appear within a content area. Use semantic HTML for paragraphs, quotations, tables and lists so the content remains clear and accessible.\n\nThe examples use the design system's default body typography. Blockquotes and tables receive their presentation from the global styles, while the text wrapper separates each example section.\n\n## Text examples\n\n<Canvas of={TextStories.Default} />",
+          "summary": "# Text These examples show how common content elements appear within a content area. Use s..."
+        }
+      }
+    },
+    "design-components-hero-banner": {
+      "id": "design-components-hero-banner",
+      "name": "HeroBanner",
+      "path": "./stories/01-design-components/hero-banner/hero-banner.stories.jsx",
+      "jsDocTags": {},
+      "reactDocgen": {
+        "description": "",
+        "methods": [],
+        "displayName": "HeroBanner",
+        "definedInFile": "/var/www/html/stories/01-design-components/hero-banner/HeroBanner.jsx",
+        "actualName": "HeroBanner",
+        "exportName": "default",
+        "props": {
+          "backgroundColor": {
+            "defaultValue": {
+              "value": "'brand'",
+              "computed": false
+            },
+            "description": "",
+            "type": {
+              "name": "enum",
+              "value": [
+                {
+                  "value": "'white'",
+                  "computed": false
+                },
+                {
+                  "value": "'brand'",
+                  "computed": false
+                },
+                {
+                  "value": "'accent'",
+                  "computed": false
+                }
+              ]
+            },
+            "required": false
+          },
+          "title": {
+            "description": "",
+            "type": {
+              "name": "string"
+            },
+            "required": false
+          },
+          "content": {
+            "description": "",
+            "type": {
+              "name": "node"
+            },
+            "required": false
+          },
+          "ctaUrl": {
+            "description": "",
+            "type": {
+              "name": "string"
+            },
+            "required": false
+          },
+          "ctaText": {
+            "description": "",
+            "type": {
+              "name": "string"
+            },
+            "required": false
+          },
+          "image": {
+            "description": "",
+            "type": {
+              "name": "string"
+            },
+            "required": false
+          },
+          "imageAlt": {
+            "description": "",
+            "type": {
+              "name": "string"
+            },
+            "required": false
+          }
+        }
+      },
+      "stories": [
+        {
+          "id": "design-components-hero-banner--default",
+          "name": "Default",
+          "snippet": "const Default = ({ title, content, ctaUrl, ctaText, image, imageAlt, backgroundColor }) => (\n  <HeroBanner\n    title={title}\n    content={content}\n    ctaUrl={ctaUrl}\n    ctaText={ctaText}\n    image={image}\n    imageAlt={imageAlt}\n    backgroundColor={backgroundColor}\n  />\n);"
+        },
+        {
+          "id": "design-components-hero-banner--background-brand",
+          "name": "Background Brand",
+          "snippet": "const BackgroundBrand = ({ title, content, ctaUrl, ctaText, backgroundColor }) => (\n  <HeroBanner\n    title={title}\n    content={content}\n    ctaUrl={ctaUrl}\n    ctaText={ctaText}\n    backgroundColor=\"brand\"\n  />\n);"
+        },
+        {
+          "id": "design-components-hero-banner--background-white",
+          "name": "Background White",
+          "snippet": "const BackgroundWhite = ({ title, content, ctaUrl, ctaText, backgroundColor }) => (\n  <HeroBanner\n    title={title}\n    content={content}\n    ctaUrl={ctaUrl}\n    ctaText={ctaText}\n    backgroundColor=\"white\"\n  />\n);"
+        },
+        {
+          "id": "design-components-hero-banner--background-accent-red",
+          "name": "Background Accent Red",
+          "snippet": "const BackgroundAccentRed = ({ title, content, ctaUrl, ctaText, backgroundColor }) => (\n  <HeroBanner\n    title={title}\n    content={content}\n    ctaUrl={ctaUrl}\n    ctaText={ctaText}\n    backgroundColor=\"accent\"\n  />\n);"
+        }
+      ],
+      "import": "import { HeroBanner } from 'tcdl-ds';\nimport image from '../../assets/images/mark-rossroe-pier.jpg';",
+      "docs": {
+        "design-components-hero-banner--about-this-component": {
+          "id": "design-components-hero-banner--about-this-component",
+          "name": "About this Component",
+          "path": "./stories/01-design-components/hero-banner/HeroBanner.mdx",
+          "title": "Design Components/Hero Banner",
+          "content": "import { Meta, Canvas, Controls } from '@storybook/addon-docs/blocks';\nimport * as HeroBannerStories from './hero-banner.stories';\n\n<Meta of={HeroBannerStories} name=\"About this Component\" />\n\n# Hero Banner\n\nUse a hero banner to introduce a page with a title, supporting content, and an optional image. Without an image, the banner uses a solid background color. With an image, it adds a dark overlay to keep the white text legible.\n\n## Default\n\n<Canvas of={HeroBannerStories.Default} />\n\n<Controls of={HeroBannerStories.Default} />\n\n## Background options\n\nThe available background color values are `white`, `brand`, and `accent`. The component defaults to `brand`.\n\n<Canvas of={HeroBannerStories.BackgroundWhite} />\n<Canvas of={HeroBannerStories.BackgroundBrand} />\n<Canvas of={HeroBannerStories.BackgroundAccentRed} />\n\n## Props\n\n<table>\n  <thead>\n    <tr><th>Prop</th><th>Type</th><th>Description</th></tr>\n  </thead>\n  <tbody>\n    <tr><td><code>title</code></td><td>string</td><td>Primary heading displayed in the banner.</td></tr>\n    <tr><td><code>content</code></td><td>React node</td><td>Supporting content displayed below the heading.</td></tr>\n    <tr><td><code>ctaUrl</code></td><td>string</td><td>URL for the optional call-to-action link.</td></tr>\n    <tr><td><code>ctaText</code></td><td>string</td><td>Text for the call-to-action link. The link only renders when both <code>ctaUrl</code> and <code>ctaText</code> are set.</td></tr>\n    <tr><td><code>image</code></td><td>string</td><td>Optional image URL. When supplied, the image fills the banner and receives a dark overlay.</td></tr>\n    <tr><td><code>imageAlt</code></td><td>string</td><td>Alternative text for the image. Leave empty when the image is decorative.</td></tr>\n    <tr><td><code>backgroundColor</code></td><td><code>white</code> | <code>brand</code> | <code>accent</code></td><td>Solid background color, used when no image is supplied. Defaults to <code>brand</code>.</td></tr>\n  </tbody>\n</table>",
+          "summary": "# Hero Banner Use a hero banner to introduce a page with a title, supporting content, and ..."
+        }
+      }
+    },
+    "design-components-image-with-text": {
+      "id": "design-components-image-with-text",
+      "name": "ImageWithText",
+      "path": "./stories/01-design-components/image-with-text/image-with-text.stories.jsx",
+      "jsDocTags": {},
+      "reactDocgen": {
+        "description": "",
+        "methods": [],
+        "displayName": "ImageWithText",
+        "definedInFile": "/var/www/html/stories/01-design-components/image-with-text/ImageWithText.jsx",
+        "actualName": "ImageWithText",
+        "exportName": "ImageWithText",
+        "props": {
+          "imageAlt": {
+            "defaultValue": {
+              "value": "''",
+              "computed": false
+            },
+            "description": "",
+            "type": {
+              "name": "string"
+            },
+            "required": false
+          },
+          "alignment": {
+            "defaultValue": {
+              "value": "'left'",
+              "computed": false
+            },
+            "description": "",
+            "type": {
+              "name": "enum",
+              "value": [
+                {
+                  "value": "'left'",
+                  "computed": false
+                },
+                {
+                  "value": "'right'",
+                  "computed": false
+                }
+              ]
+            },
+            "required": false
+          },
+          "backgroundColor": {
+            "defaultValue": {
+              "value": "'white'",
+              "computed": false
+            },
+            "description": "",
+            "type": {
+              "name": "enum",
+              "value": [
+                {
+                  "value": "'white'",
+                  "computed": false
+                },
+                {
+                  "value": "'brand'",
+                  "computed": false
+                },
+                {
+                  "value": "'accent'",
+                  "computed": false
+                }
+              ]
+            },
+            "required": false
+          },
+          "image": {
+            "description": "",
+            "type": {
+              "name": "string"
+            },
+            "required": true
+          },
+          "title": {
+            "description": "",
+            "type": {
+              "name": "string"
+            },
+            "required": false
+          },
+          "content": {
+            "description": "",
+            "type": {
+              "name": "node"
+            },
+            "required": false
+          },
+          "ctaText": {
+            "description": "",
+            "type": {
+              "name": "string"
+            },
+            "required": false
+          },
+          "ctaUrl": {
+            "description": "",
+            "type": {
+              "name": "string"
+            },
+            "required": false
+          }
+        }
+      },
+      "stories": [
+        {
+          "id": "design-components-image-with-text--default",
+          "name": "Default",
+          "snippet": "const Default = () => <ImageWithText\n    image={image}\n    imageAlt=\"Alt text for the image\"\n    alignment=\"left\"\n    backgroundColor=\"white\"\n    title=\"Design Systems for ambitious organisations\"\n    content=\"Design systems help ambitious organisations create consistent, efficient, and scalable digital experiences.\"\n    ctaText=\"Read more\"\n    ctaUrl=\"#\" />;"
+        },
+        {
+          "id": "design-components-image-with-text--image-right",
+          "name": "Image Right",
+          "snippet": "const ImageRight = () => <ImageWithText\n    image={image}\n    imageAlt=\"Alt text for the image\"\n    alignment=\"right\"\n    backgroundColor=\"white\"\n    title=\"Design Systems for ambitious organisations\"\n    content=\"Design systems help ambitious organisations create consistent, efficient, and scalable digital experiences.\"\n    ctaText=\"Read more\"\n    ctaUrl=\"#\" />;"
+        },
+        {
+          "id": "design-components-image-with-text--navy-background",
+          "name": "Navy Background",
+          "snippet": "const NavyBackground = () => <ImageWithText\n    image={image}\n    imageAlt=\"Alt text for the image\"\n    alignment=\"left\"\n    backgroundColor=\"brand\"\n    title=\"Design Systems for ambitious organisations\"\n    content=\"Design systems help ambitious organisations create consistent, efficient, and scalable digital experiences.\"\n    ctaText=\"Read more\"\n    ctaUrl=\"#\" />;"
+        },
+        {
+          "id": "design-components-image-with-text--red-background",
+          "name": "Red Background",
+          "snippet": "const RedBackground = () => <ImageWithText\n    image={image}\n    imageAlt=\"Alt text for the image\"\n    alignment=\"left\"\n    backgroundColor=\"accent\"\n    title=\"Design Systems for ambitious organisations\"\n    content=\"Design systems help ambitious organisations create consistent, efficient, and scalable digital experiences.\"\n    ctaText=\"Read more\"\n    ctaUrl=\"#\" />;"
+        }
+      ],
+      "import": "import { ImageWithText } from 'tcdl-ds';\nimport image from '../../assets/images/mark-rossroe-pier-square.jpg';",
+      "docs": {
+        "design-components-image-with-text--about-this-component": {
+          "id": "design-components-image-with-text--about-this-component",
+          "name": "About this Component",
+          "path": "./stories/01-design-components/image-with-text/ImageWithText.mdx",
+          "title": "Design Components/Image With Text",
+          "content": "import { Meta, Canvas, Controls } from '@storybook/addon-docs/blocks';\nimport * as ImageWithTextStories from './image-with-text.stories';\n\n<Meta of={ImageWithTextStories} name=\"About this Component\" />\n\n# Image with text\n\nUse the image with text component to pair an image with a short title, body content and an optional call to action. Body content can be plain text or React content such as paragraphs.\n\n## Default\n\nBy default the image appears before the text. Use the controls below to edit each prop.\n\n<Canvas of={ImageWithTextStories.Default} />\n\n<Controls of={ImageWithTextStories.Default} />\n\n## Background options\n\nChoose `white`, `brand`, or `accent` with the `backgroundColor` control.\n\n<Canvas of={ImageWithTextStories.NavyBackground} />\n<Canvas of={ImageWithTextStories.RedBackground} />\n\n## Image on the right\n\nSet `alignment` to `right` to place the image after the text.\n\n<Canvas of={ImageWithTextStories.ImageRight} />\n\n## Props\n\n<table>\n  <thead>\n    <tr>\n      <th>Prop</th>\n      <th>Type</th>\n      <th>Description</th>\n    </tr>\n  </thead>\n  <tbody>\n    <tr><td><code>image</code></td><td>string</td><td>URL of the image.</td></tr>\n    <tr><td><code>imageAlt</code></td><td>string</td><td>Alternative text for the image. Leave empty if the image is decorative.</td></tr>\n    <tr><td><code>alignment</code></td><td><code>left</code> | <code>right</code></td><td>Side of the text the image appears on.</td></tr>\n    <tr><td><code>backgroundColor</code></td><td><code>white</code> | <code>brand</code> | <code>accent</code></td><td>Background color. Defaults to <code>white</code>.</td></tr>\n    <tr><td><code>title</code></td><td>string</td><td>Heading for the component.</td></tr>\n    <tr><td><code>content</code></td><td>React node</td><td>Body content, such as plain text or paragraph elements.</td></tr>\n    <tr><td><code>ctaText</code></td><td>string</td><td>Text of the call to action link.</td></tr>\n    <tr><td><code>ctaUrl</code></td><td>string</td><td>URL of the call to action link. The link only renders when both <code>ctaText</code> and <code>ctaUrl</code> are set.</td></tr>\n  </tbody>\n</table>\n",
+          "summary": "# Image with text Use the image with text component to pair an image with a short title, b..."
+        }
+      }
+    },
+    "design-components-quote": {
+      "id": "design-components-quote",
+      "name": "Quote",
+      "path": "./stories/01-design-components/quote/quote.stories.jsx",
+      "jsDocTags": {},
+      "reactDocgen": {
+        "description": "",
+        "methods": [],
+        "displayName": "Quote",
+        "definedInFile": "/var/www/html/stories/01-design-components/quote/Quote.jsx",
+        "actualName": "Quote",
+        "exportName": "default",
+        "props": {
+          "text": {
+            "description": "",
+            "type": {
+              "name": "string"
+            },
+            "required": true
+          },
+          "author": {
+            "description": "",
+            "type": {
+              "name": "string"
+            },
+            "required": false
+          },
+          "position": {
+            "description": "",
+            "type": {
+              "name": "string"
+            },
+            "required": false
+          },
+          "backgroundColor": {
+            "description": "",
+            "type": {
+              "name": "enum",
+              "value": [
+                {
+                  "value": "'white'",
+                  "computed": false
+                },
+                {
+                  "value": "'brand'",
+                  "computed": false
+                },
+                {
+                  "value": "'accent'",
+                  "computed": false
+                }
+              ]
+            },
+            "required": false
+          }
+        }
+      },
+      "stories": [
+        {
+          "id": "design-components-quote--default",
+          "name": "Default",
+          "snippet": "const Default = () => <Quote\n    text=\"Amazing work. If you need a design system re-architected, go talk to The Confident.\"\n    author=\"Alex Sturtivant\"\n    position=\"Royal Borough of Greenwich\"\n    backgroundColor=\"white\" />;"
+        },
+        {
+          "id": "design-components-quote--quote-brand",
+          "name": "Quote Brand",
+          "snippet": "const QuoteBrand = () => <Quote\n    text=\"Amazing work. If you need a design system re-architected, go talk to The Confident.\"\n    author=\"Alex Sturtivant\"\n    position=\"Royal Borough of Greenwich\"\n    backgroundColor=\"brand\" />;"
+        },
+        {
+          "id": "design-components-quote--quote-accent",
+          "name": "Quote Accent",
+          "snippet": "const QuoteAccent = () => <Quote\n    text=\"Amazing work. If you need a design system re-architected, go talk to The Confident.\"\n    author=\"Alex Sturtivant\"\n    position=\"Royal Borough of Greenwich\"\n    backgroundColor=\"accent\" />;"
+        },
+        {
+          "id": "design-components-quote--no-position",
+          "name": "No Position",
+          "snippet": "const NoPosition = () => <Quote\n    text=\"Amazing work. If you need a design system re-architected, go talk to The Confident.\"\n    author=\"Alex Sturtivant\"\n    position=\"\"\n    backgroundColor=\"white\" />;"
+        },
+        {
+          "id": "design-components-quote--no-author-no-position",
+          "name": "No Author No Position",
+          "snippet": "const NoAuthorNoPosition = () => <Quote\n    text=\"Amazing work. If you need a design system re-architected, go talk to The Confident.\"\n    author=\"\"\n    position=\"\"\n    backgroundColor=\"white\" />;"
+        }
+      ],
+      "import": "import { Quote } from 'tcdl-ds';",
+      "docs": {
+        "design-components-quote--about-this-component": {
+          "id": "design-components-quote--about-this-component",
+          "name": "About this Component",
+          "path": "./stories/01-design-components/quote/Quote.mdx",
+          "title": "Design Components/Quote",
+          "content": "import { Meta, Canvas } from '@storybook/addon-docs/blocks';\nimport * as QuoteStories from './quote.stories';\n\n<Meta of={QuoteStories} name=\"About this Component\" />\n\n# Quote\n\n## Implementation status\n\nThe quote component is implemented. It supports quote text, an optional author and position, and an optional background color.\n\n<Canvas of={QuoteStories.Default} />",
+          "summary": "# Quote ## Implementation status The quote component is implemented. It supports quote tex..."
+        }
+      }
+    },
+    "design-components-text": {
+      "id": "design-components-text",
+      "name": "Text",
+      "path": "./stories/01-design-components/text/text.stories.jsx",
+      "jsDocTags": {},
+      "reactDocgen": {
+        "description": "",
+        "methods": [],
+        "displayName": "Text",
+        "definedInFile": "/var/www/html/stories/01-design-components/text/Text.jsx",
+        "actualName": "Text",
+        "exportName": "default",
+        "props": {
+          "children": {
+            "description": "",
+            "type": {
+              "name": "node"
+            },
+            "required": true
+          },
+          "backgroundColor": {
+            "description": "",
+            "type": {
+              "name": "enum",
+              "value": [
+                {
+                  "value": "'white'",
+                  "computed": false
+                },
+                {
+                  "value": "'brand'",
+                  "computed": false
+                },
+                {
+                  "value": "'accent'",
+                  "computed": false
+                }
+              ]
+            },
+            "required": false
+          }
+        }
+      },
+      "stories": [
+        {
+          "id": "design-components-text--default",
+          "name": "Default",
+          "snippet": "const Default = () => <Text backgroundColor=\"white\">(<>\n      <h2>Small by choice. Not by accident.</h2>\n      <p>\n        When you contact us, the person who replies is the person doing the\n        work. A small, senior team means direct access to deep LocalGov\n        Drupal expertise.\n      </p>\n      <p>\n        Our code is used by 60+ councils across the UK and Ireland. <a href=\"#\">Find out more about our work</a>.\n      </p>\n    </>)</Text>;"
+        },
+        {
+          "id": "design-components-text--background-brand",
+          "name": "Background Brand",
+          "snippet": "const BackgroundBrand = () => <Text backgroundColor=\"brand\">(<>\n      <h2>Small by choice. Not by accident.</h2>\n      <p>\n        When you contact us, the person who replies is the person doing the\n        work. A small, senior team means direct access to deep LocalGov\n        Drupal expertise.\n      </p>\n      <p>\n        Our code is used by 60+ councils across the UK and Ireland. <a href=\"#\">Find out more about our work</a>.\n      </p>\n    </>)</Text>;"
+        },
+        {
+          "id": "design-components-text--background-accent",
+          "name": "Background Accent",
+          "snippet": "const BackgroundAccent = () => <Text backgroundColor=\"accent\">(<>\n      <h2>Small by choice. Not by accident.</h2>\n      <p>\n        When you contact us, the person who replies is the person doing the\n        work. A small, senior team means direct access to deep LocalGov\n        Drupal expertise.\n      </p>\n      <p>\n        Our code is used by 60+ councils across the UK and Ireland. <a href=\"#\">Find out more about our work</a>.\n      </p>\n    </>)</Text>;"
+        }
+      ],
+      "import": "import { Text } from 'tcdl-ds';"
+    },
+    "site-sections-header": {
+      "id": "site-sections-header",
+      "name": "Header",
+      "path": "./stories/02-site-sections/header/header.stories.jsx",
+      "jsDocTags": {},
+      "reactDocgen": {
+        "description": "",
+        "methods": [],
+        "displayName": "Header",
+        "definedInFile": "/var/www/html/stories/02-site-sections/header/Header.jsx",
+        "actualName": "Header",
+        "exportName": "Header",
+        "props": {
+          "logo": {
+            "defaultValue": {
+              "value": "<a href=\"/\" target=\"_self\"><img src={logoImage} alt=\"The Confident\" /></a>",
+              "computed": false
+            },
+            "required": false
+          },
+          "navigation": {
+            "defaultValue": {
+              "value": "[\n  { label: 'About Us', url: '/' },\n  { label: 'What We Do', url: '/' },\n  { label: 'Case Studies', url: '/#' },\n  { label: 'Blog', url: '/#' },\n  { label: 'Contact Us', url: '/#' },\n]",
+              "computed": false
+            },
+            "required": false
+          }
+        }
+      },
+      "stories": [
+        {
+          "id": "site-sections-header--default",
+          "name": "Default",
+          "snippet": "const Default = () => <Header navigation={defaultNavigation} />;"
+        }
+      ],
+      "import": "import { Header } from 'tcdl-ds';\nimport { defaultNavigation } from './Header';",
+      "docs": {
+        "site-sections-header--about-this-component": {
+          "id": "site-sections-header--about-this-component",
+          "name": "About this Component",
+          "path": "./stories/02-site-sections/header/Header.mdx",
+          "title": "Site Sections/Header",
+          "content": "import { Meta, Canvas, Controls } from '@storybook/addon-docs/blocks';\nimport * as HeaderStories from './header.stories';\n\n<Meta of={HeaderStories} name=\"About this Component\" />\n\n# Header\n\nThe site header places the The Confident logo and primary navigation on the brand-color background. It uses the The Confident logo and navigation links by default, so use `<Header />` for the standard header. Supply custom `logo` or `navigation` values when a page needs to override those defaults.\n\n## Default\n\nThe default logo includes alternative text, and the default navigation uses clear link labels. Edit the `navigation` object control to change menu labels and URLs. When overriding the logo, provide meaningful alternative text.\n\n<Canvas of={HeaderStories.Default} />\n\n<Controls of={HeaderStories.Default} />\n\n## Props\n\n<table>\n  <thead>\n    <tr>\n      <th>Prop</th>\n      <th>Type</th>\n      <th>Description</th>\n    </tr>\n  </thead>\n  <tbody>\n    <tr><td><code>logo</code></td><td>React node</td><td>Brand logo content, typically a linked image. Defaults to the The Confident logo linked to the home page.</td></tr>\n    <tr><td><code>navigation</code></td><td>Array of objects</td><td>Navigation items with a <code>label</code> and <code>url</code>. Defaults to the primary The Confident navigation and can be edited in Storybook Controls.</td></tr>\n  </tbody>\n</table>\n\n`topContent` is currently accepted by the component and exposed in Storybook Controls, but is not rendered.",
+          "summary": "# Header The site header places the The Confident logo and primary navigation on the brand..."
+        }
+      }
+    },
+    "site-sections-breadcrumbs": {
+      "id": "site-sections-breadcrumbs",
+      "name": "Breadcrumbs",
+      "path": "./stories/02-site-sections/breadcrumbs/breadcrumbs.stories.jsx",
+      "jsDocTags": {},
+      "reactDocgen": {
+        "description": "",
+        "methods": [],
+        "displayName": "Breadcrumbs",
+        "definedInFile": "/var/www/html/stories/02-site-sections/breadcrumbs/Breadcrumbs.jsx",
+        "actualName": "Breadcrumbs",
+        "exportName": "Breadcrumbs"
+      },
+      "stories": [
+        {
+          "id": "site-sections-breadcrumbs--default",
+          "name": "Default",
+          "snippet": "const Default = () => (\n  <div className=\"tcdl-ds\">\n    <Breadcrumbs />\n  </div>\n);"
+        }
+      ],
+      "import": "import { Breadcrumbs } from 'tcdl-ds';"
+    },
+    "site-sections-footer": {
+      "id": "site-sections-footer",
+      "name": "Footer",
+      "path": "./stories/02-site-sections/footer/footer.stories.jsx",
+      "jsDocTags": {},
+      "reactDocgen": {
+        "description": "",
+        "methods": [],
+        "displayName": "Footer",
+        "definedInFile": "/var/www/html/stories/02-site-sections/footer/Footer.jsx",
+        "actualName": "Footer",
+        "exportName": "Footer"
+      },
+      "stories": [
+        {
+          "id": "site-sections-footer--default",
+          "name": "Default",
+          "snippet": "const Default = () => (\n  <div className=\"tcdl-ds\">\n    <Footer />\n  </div>\n);"
+        }
+      ],
+      "import": "import { Footer } from 'tcdl-ds';",
+      "docs": {
+        "site-sections-footer--about-this-component": {
+          "id": "site-sections-footer--about-this-component",
+          "name": "About this Component",
+          "path": "./stories/02-site-sections/footer/Footer.mdx",
+          "title": "Site Sections/Footer",
+          "content": "import { Meta, Canvas } from '@storybook/addon-docs/blocks';\nimport * as FooterStories from './footer.stories';\n\n<Meta of={FooterStories} name=\"About this Component\" />\n\n# Footer\n\nThe site footer sits at the bottom of every page on the brand-color background. Use `<Footer />` for the standard footer.\n\n## Default\n\n<Canvas of={FooterStories.Default} />\n\n## Structure\n\nThe footer uses a two-column grid:\n\n- **Brand:** The Confident logo with the company registration, VAT and UNGM numbers.\n- **Link blocks:** three columns of links, each with a small heading:\n  - **Services:** Web Consultancy, LocalGov Drupal, Design Systems and Retainers.\n  - **Policies:** Social Value, Modern Slavery and Sustainability statements, the Gender Action Plan and the Corporate Environmental Policy.\n  - **Company:** About Us, What We Do, Case Studies, Blog and Contact Us.\n\n## Accessibility\n\n- The footer uses a `<footer>` element, so assistive technology recognises it as the page's footer landmark.\n- Each link block has an `<h2>` heading, so screen reader users can jump between blocks by heading.\n- The logo has alternative text.\n\n## Props\n\nThe footer takes no props. Its logo, company details and links are set inside the component, so edit `Footer.jsx` to change them.\n",
+          "summary": "# Footer The site footer sits at the bottom of every page on the brand-color background. U..."
+        }
+      }
+    },
+    "pages-sample-page": {
+      "id": "pages-sample-page",
+      "name": "SamplePage",
+      "path": "./stories/03-pages/sample-page.stories.jsx",
+      "jsDocTags": {},
+      "error": {
+        "name": "No component found",
+        "message": "We could not detect the component from your story file. Specify meta.component.\n  13 | const imageAlt = 'A person sitting beside the water at dusk.';\n  14 |\n> 15 | export default {\n     | ^\n  16 |   title: 'Pages/Sample Page',\n  17 |   parameters: {\n  18 |     layout: 'fullscreen',\n\n./stories/03-pages/sample-page.stories.jsx:\nimport { Header } from '../02-site-sections/header/Header';\nimport { Footer } from '../02-site-sections/footer/Footer';\nimport { Breadcrumbs } from '../02-site-sections/breadcrumbs/Breadcrumbs';\nimport { ImageWithText } from '../01-design-components/image-with-text/ImageWithText';\nimport Quote from '../01-design-components/quote/Quote';\nimport Text from '../01-design-components/text/Text';\nimport imageRossroePierSquare from '../assets/images/mark-rossroe-pier-square.jpg';\nimport imageLandscape from '../assets/images/mark-rossroe-pier.jpg';\nimport image600x450 from '../assets/images/van-connemara-600x450.jpg';\nimport './sample-page.css';\nimport HeroBanner from '../01-design-components/hero-banner/HeroBanner';\n\nconst imageAlt = 'A person sitting beside the water at dusk.';\n\nexport default {\n  title: 'Pages/Sample Page',\n  parameters: {\n    layout: 'fullscreen',\n  },\n};\n\nexport const Default = {\n  render: () => (\n    <div className=\"sample-page\">\n      <Header />\n\n      <HeroBanner\n        title=\"Built by the people who build LocalGov Drupal.\"\n        content=\"Our code is used by 60+ councils across the UK and Ireland. Work directly with the people shaping the platform.\"\n        ctaUrl=\"mailto:info@the-confident.com\"\n        ctaText=\"Talk to us\"\n        image={imageLandscape}\n        imageAlt={imageAlt}\n      />\n\n      <main className=\"sample-page__main\">\n\n        <Text>\n          <h1>Trusted by the people you trust</h1>\n          <p>We work with people like: government organisations, universities, and other public sector bodies.</p>\n          <p>We work with people like: ambitious and innovative companies pushing the boundaries of their industries.</p>\n          <p>Our work spans: consultancy, design, design systems, and digital transformation projects.</p>\n        </Text>\n\n        <Quote\n          text=\"Amazing work. If you need a design system re-architected, go talk to The Confident.\"\n          author=\"Alex Sturtivant\"\n          position=\"Royal Borough of Greenwich\"\n          backgroundColor=\"white\"\n        />\n\n        <ImageWithText\n          image={imageRossroePierSquare}\n          imageAlt={imageAlt}\n          title=\"The people behind LocalGov Drupal\"\n          content=\"Led by Mark Conroy, LocalGov Drupal's frontend lead, The Confident brings platform-level knowledge to council websites, design systems, and digital teams.\"\n          ctaText=\"See how we work\"\n          ctaUrl=\"https://the-confident.com/#about\"\n        />\n\n        <ImageWithText\n          image={imageRossroePierSquare}\n          imageAlt={imageAlt}\n          alignment=\"right\"\n          backgroundColor=\"white\"\n          title=\"Build once. Share with everyone.\"\n          content=\"A council can fund a solution built for its needs, then release it as open source so every council can use and improve it at no cost.\"\n          ctaText=\"Explore Build to Share\"\n          ctaUrl=\"https://the-confident.com/#build-to-share\"\n        />\n\n        <ImageWithText\n          image={imageRossroePierSquare}\n          imageAlt={imageAlt}\n          backgroundColor=\"white\"\n          title=\"Design systems built to scale\"\n          content=\"We re-architected the Royal Borough of Greenwich's design system to LocalGov Drupal standards: accessible, consistent, and ready to grow across the borough's digital estate.\"\n          ctaText=\"See our work\"\n          ctaUrl=\"https://the-confident.com/#work\"\n        />\n\n        <Text backgroundColor=\"accent\">\n          <h2>Small by choice. Not by accident.</h2>\n          <p>\n            When you contact us, the person who replies is the person doing\n            the work. A small, senior team means direct access to deep\n            LocalGov Drupal expertise.\n          </p>\n        </Text>\n\n      </main>\n\n      <Footer />\n    </div>\n  ),\n};\n\nexport const ServicesPage = {\n  title: 'Pages/Services Page',\n  parameters: {\n    layout: 'fullscreen',\n  },\n  render: () => (\n    <div className=\"sample-page\">\n      <Header />\n\n      <HeroBanner\n        title=\"Trusted by the people you trust\"\n        content=\"This is an example services listing page.\"\n        ctaUrl=\"#\"\n        ctaText=\"Read more\"\n        image={imageLandscape}\n        imageAlt={imageAlt}\n      />\n\n      <main className=\"sample-page__main container padding-all\">\n        <h1>This will become an example services listing page</h1>\n        <ul>\n          <li><a href=\"#\">Web Consultancy</a> (Expert guidance, no fuss. Get things done.)</li>\n          <li><a href=\"#\">LocalGov Drupal</a> (Built by the people who build LocalGov Drupal.)</li>\n          <li><a href=\"#\">Design Systems</a> (Your brand consistency across your digital products)</li>\n          <li><a href=\"#\">Retainers</a> (Ongoing support for your digital projects)</li>\n        </ul>\n      </main>\n\n      <Footer />\n    </div>\n  ),\n};\n\nexport const ListingPage = {\n  title: 'Pages/Listing Page',\n  parameters: {\n    layout: 'fullscreen',\n  },\n  render: () => (\n    <div className=\"sample-page\">\n      <Header />\n\n      <HeroBanner\n        title=\"Listing Page\"\n        content=\"This is an example listing page.\"\n        ctaUrl=\"#\"\n        ctaText=\"Read more\"\n        image={imageLandscape}\n        imageAlt={imageAlt}\n      />\n\n      <main className=\"sample-page__main container padding-all\">\n        <h1>This will become an example listing page</h1>\n      </main>\n\n      <Footer />\n    </div>\n  ),\n};\n\nexport const BlogArticlePage = {\n  title: 'Pages/Blog Article Page',\n  parameters: {\n    layout: 'fullscreen',\n  },\n  render: () => (\n    <div className=\"sample-page\">\n      <Header />\n      <Breadcrumbs />\n\n      <main className=\"sample-page__main container padding-all\">\n          <h1>Better public services through shared digital infrastructure</h1>\n          <p>The Build to Share model turns one council's investment into an open-source improvement for the whole sector. It aligns with the Local Digital Declaration in the UK and the Build to Share initiative in Ireland.</p>\n          <p>Occaecati labore quisquam tempore. Tempore ratione vitae voluptate incidunt quas veritatis mollitia doloribus at cum. Consectetur qui beatae harum et.</p>\n          <img src={image600x450} alt={imageAlt} />\n          <p>Cumque ut architecto itaque necessitatibus quae ea aut ut esse qui dolor illo explicabo id. Eveniet cupiditate nesciunt eum quisquam autem numquam hic tempora temporibus ab et ut blanditiis. Aut qui voluptatem odit voluptatem quod rerum recusandae possimus. Sunt voluptatem praesentium sed eos quia. Praesentium minus ad dolores architecto ipsa facere ipsum ab harum nisi cum minus id rerum eum.</p>\n          <p>Rem dolorem omnis explicabo. Neque est iste et aut voluptates fuga expedita ex. Itaque ad sunt sit distinctio ea illum quis. Voluptate eum at impedit et perspiciatis rem ut ut beatae. Velit deleniti nostrum eos iste cupiditate dolores occaecati amet quo. Optio omnis omnis unde ut iusto sunt et.</p>\n          <p>Impedit inventore qui eaque est est consequatur nobis officiis dolores ratione et culpa molestias. Fuga distinctio aut iste quo natus impedit incidunt eos impedit eligendi quae totam quia non rerum. Ut ipsam vero nemo saepe adipisci facere veritatis temporibus et earum rem. Ipsum eum error ut veritatis est mollitia iusto suscipit nam.</p>\n      </main>\n\n      <Footer />\n    </div>\n  ),\n};\n"
+      },
+      "stories": [
+        {
+          "id": "pages-sample-page--default",
+          "name": "Default",
+          "snippet": "const Default = () => (\n  <div className=\"sample-page\">\n    <Header />\n\n    <HeroBanner\n      title=\"Built by the people who build LocalGov Drupal.\"\n      content=\"Our code is used by 60+ councils across the UK and Ireland. Work directly with the people shaping the platform.\"\n      ctaUrl=\"mailto:info@the-confident.com\"\n      ctaText=\"Talk to us\"\n      image={imageLandscape}\n      imageAlt={imageAlt}\n    />\n\n    <main className=\"sample-page__main\">\n\n      <Text>\n        <h1>Trusted by the people you trust</h1>\n        <p>We work with people like: government organisations, universities, and other public sector bodies.</p>\n        <p>We work with people like: ambitious and innovative companies pushing the boundaries of their industries.</p>\n        <p>Our work spans: consultancy, design, design systems, and digital transformation projects.</p>\n      </Text>\n\n      <Quote\n        text=\"Amazing work. If you need a design system re-architected, go talk to The Confident.\"\n        author=\"Alex Sturtivant\"\n        position=\"Royal Borough of Greenwich\"\n        backgroundColor=\"white\"\n      />\n\n      <ImageWithText\n        image={imageRossroePierSquare}\n        imageAlt={imageAlt}\n        title=\"The people behind LocalGov Drupal\"\n        content=\"Led by Mark Conroy, LocalGov Drupal's frontend lead, The Confident brings platform-level knowledge to council websites, design systems, and digital teams.\"\n        ctaText=\"See how we work\"\n        ctaUrl=\"https://the-confident.com/#about\"\n      />\n\n      <ImageWithText\n        image={imageRossroePierSquare}\n        imageAlt={imageAlt}\n        alignment=\"right\"\n        backgroundColor=\"white\"\n        title=\"Build once. Share with everyone.\"\n        content=\"A council can fund a solution built for its needs, then release it as open source so every council can use and improve it at no cost.\"\n        ctaText=\"Explore Build to Share\"\n        ctaUrl=\"https://the-confident.com/#build-to-share\"\n      />\n\n      <ImageWithText\n        image={imageRossroePierSquare}\n        imageAlt={imageAlt}\n        backgroundColor=\"white\"\n        title=\"Design systems built to scale\"\n        content=\"We re-architected the Royal Borough of Greenwich's design system to LocalGov Drupal standards: accessible, consistent, and ready to grow across the borough's digital estate.\"\n        ctaText=\"See our work\"\n        ctaUrl=\"https://the-confident.com/#work\"\n      />\n\n      <Text backgroundColor=\"accent\">\n        <h2>Small by choice. Not by accident.</h2>\n        <p>\n          When you contact us, the person who replies is the person doing\n          the work. A small, senior team means direct access to deep\n          LocalGov Drupal expertise.\n        </p>\n      </Text>\n\n    </main>\n\n    <Footer />\n  </div>\n);"
+        },
+        {
+          "id": "pages-sample-page--services-page",
+          "name": "Services Page",
+          "snippet": "const ServicesPage = () => (\n  <div className=\"sample-page\">\n    <Header />\n\n    <HeroBanner\n      title=\"Trusted by the people you trust\"\n      content=\"This is an example services listing page.\"\n      ctaUrl=\"#\"\n      ctaText=\"Read more\"\n      image={imageLandscape}\n      imageAlt={imageAlt}\n    />\n\n    <main className=\"sample-page__main container padding-all\">\n      <h1>This will become an example services listing page</h1>\n      <ul>\n        <li><a href=\"#\">Web Consultancy</a> (Expert guidance, no fuss. Get things done.)</li>\n        <li><a href=\"#\">LocalGov Drupal</a> (Built by the people who build LocalGov Drupal.)</li>\n        <li><a href=\"#\">Design Systems</a> (Your brand consistency across your digital products)</li>\n        <li><a href=\"#\">Retainers</a> (Ongoing support for your digital projects)</li>\n      </ul>\n    </main>\n\n    <Footer />\n  </div>\n);"
+        },
+        {
+          "id": "pages-sample-page--listing-page",
+          "name": "Listing Page",
+          "snippet": "const ListingPage = () => (\n  <div className=\"sample-page\">\n    <Header />\n\n    <HeroBanner\n      title=\"Listing Page\"\n      content=\"This is an example listing page.\"\n      ctaUrl=\"#\"\n      ctaText=\"Read more\"\n      image={imageLandscape}\n      imageAlt={imageAlt}\n    />\n\n    <main className=\"sample-page__main container padding-all\">\n      <h1>This will become an example listing page</h1>\n    </main>\n\n    <Footer />\n  </div>\n);"
+        },
+        {
+          "id": "pages-sample-page--blog-article-page",
+          "name": "Blog Article Page",
+          "snippet": "const BlogArticlePage = () => (\n  <div className=\"sample-page\">\n    <Header />\n    <Breadcrumbs />\n\n    <main className=\"sample-page__main container padding-all\">\n        <h1>Better public services through shared digital infrastructure</h1>\n        <p>The Build to Share model turns one council's investment into an open-source improvement for the whole sector. It aligns with the Local Digital Declaration in the UK and the Build to Share initiative in Ireland.</p>\n        <p>Occaecati labore quisquam tempore. Tempore ratione vitae voluptate incidunt quas veritatis mollitia doloribus at cum. Consectetur qui beatae harum et.</p>\n        <img src={image600x450} alt={imageAlt} />\n        <p>Cumque ut architecto itaque necessitatibus quae ea aut ut esse qui dolor illo explicabo id. Eveniet cupiditate nesciunt eum quisquam autem numquam hic tempora temporibus ab et ut blanditiis. Aut qui voluptatem odit voluptatem quod rerum recusandae possimus. Sunt voluptatem praesentium sed eos quia. Praesentium minus ad dolores architecto ipsa facere ipsum ab harum nisi cum minus id rerum eum.</p>\n        <p>Rem dolorem omnis explicabo. Neque est iste et aut voluptates fuga expedita ex. Itaque ad sunt sit distinctio ea illum quis. Voluptate eum at impedit et perspiciatis rem ut ut beatae. Velit deleniti nostrum eos iste cupiditate dolores occaecati amet quo. Optio omnis omnis unde ut iusto sunt et.</p>\n        <p>Impedit inventore qui eaque est est consequatur nobis officiis dolores ratione et culpa molestias. Fuga distinctio aut iste quo natus impedit incidunt eos impedit eligendi quae totam quia non rerum. Ut ipsam vero nemo saepe adipisci facere veritatis temporibus et earum rem. Ipsum eum error ut veritatis est mollitia iusto suscipit nam.</p>\n    </main>\n\n    <Footer />\n  </div>\n);"
+        }
+      ],
+      "import": "import { Breadcrumbs, Footer, Header, HeroBanner, ImageWithText, Quote, Text } from 'tcdl-ds';"
+    },
+    "pages-why-a-design-system": {
+      "id": "pages-why-a-design-system",
+      "name": "WhyaDesignSystem",
+      "path": "./stories/03-pages/the-confident-design-system.stories.jsx",
+      "jsDocTags": {},
+      "error": {
+        "name": "No component found",
+        "message": "We could not detect the component from your story file. Specify meta.component.\n   9 | const imageAlt = 'A person looking out across a landscape';\n  10 |\n> 11 | export default {\n     | ^\n  12 |   title: 'Pages/Why a Design System',\n  13 |   parameters: {\n  14 |     layout: 'fullscreen',\n\n./stories/03-pages/the-confident-design-system.stories.jsx:\nimport { Header } from '../02-site-sections/header/Header';\nimport { ImageWithText } from '../01-design-components/image-with-text/ImageWithText';\nimport Text from '../01-design-components/text/Text';\nimport imageLandscape from '../assets/images/mark-rossroe-pier.jpg';\nimport imageSquare from '../assets/images/mark-rossroe-pier-square.jpg';\nimport './sample-page.css';\nimport HeroBanner from '../01-design-components/hero-banner/HeroBanner';\n\nconst imageAlt = 'A person looking out across a landscape';\n\nexport default {\n  title: 'Pages/Why a Design System',\n  parameters: {\n    layout: 'fullscreen',\n  },\n};\n\nexport const Default = {\n  render: () => (\n    <div className=\"sample-page\">\n      <Header\n        navigation={[\n          { label: 'Overview', url: '#welcome' },\n          { label: 'The challenge', url: '#problem' },\n          { label: 'The benefits', url: '#benefits' },\n          { label: 'How it works', url: '#how-it-works' },\n          { label: 'Get in touch', url: '#contact' },\n        ]}\n      />\n\n      <HeroBanner\n        title=\"Why have a design system?\"\n        content=\"A shared foundation for more consistent, accessible and efficient digital experiences.\"\n        image={imageLandscape}\n        imageAlt={imageAlt}\n      />\n\n      <main className=\"sample-page__main\">\n        <ImageWithText\n          image={imageSquare}\n          imageAlt={imageAlt}\n          title=\"A shared foundation for digital work\"\n          content={\n            <>\n              <p>A design system brings reusable interface components, design decisions and guidance together in one place. It gives designers, developers and content teams a common language for creating and improving digital services.</p>\n              <p>Whether you manage one website or a portfolio of products, a design system helps your teams deliver experiences that feel coherent and work well for the people who use them.</p>\n            </>\n          }\n        />\n\n        <Text>\n          <h2>What happens without one?</h2>\n          <p>As products and teams grow, interface decisions are often repeated in different places. Small differences accumulate, and even straightforward changes can take longer than they should.</p>\n          <ul>\n            <li>Similar patterns are designed and built more than once.</li>\n            <li>Visual and interaction choices vary between pages or products.</li>\n            <li>Accessibility and responsive behaviour are handled inconsistently.</li>\n            <li>Teams spend time resolving the same questions instead of improving the experience.</li>\n          </ul>\n\n          <h2>What a design system makes possible</h2>\n          <h3>Consistency people can rely on</h3>\n          <p>Shared components and clear guidance make familiar patterns behave and look consistently across your digital services. That makes experiences easier to understand and strengthens trust in your organisation.</p>\n          <h3>More time for meaningful work</h3>\n          <p>Teams can start with proven patterns instead of rebuilding common elements. Designers and developers can focus more of their effort on the needs that make each service unique.</p>\n          <h3>Accessibility built into the process</h3>\n          <p>Accessible defaults and documented interaction patterns help teams make inclusive choices from the beginning, rather than relying on late fixes.</p>\n          <h3>Changes that scale</h3>\n          <p>When a shared component or standard improves, teams have a clear path to apply that improvement wherever it is used. Maintenance becomes more predictable as products evolve.</p>\n\n          <h2>A system your teams can use and grow</h2>\n          <p>A useful design system is more than a component library. It combines foundations such as typography, colour and spacing with tested components, accessibility guidance and practical documentation.</p>\n          <p>Teams can contribute as they learn, while agreed ownership and review keep the system dependable. Start with the patterns that will make the biggest difference, then expand in response to real needs.</p>\n          <p>The result is a shared resource that supports good decisions without making every website or service look and work exactly the same.</p>\n\n          <h2>Start a conversation</h2>\n          <p>Every organisation has different users, services and constraints. A good first step is understanding where a shared design system could make the biggest difference.</p>\n          <h2 className=\"heading heading--xs\">Mark Conroy</h2>\n          <p>Get in touch at <a href=\"mailto:info@the-confident.com\">info@the-confident.com</a> to discuss your design system.</p>\n        </Text>\n      </main>\n\n    </div>\n  ),\n};\n"
+      },
+      "stories": [
+        {
+          "id": "pages-why-a-design-system--default",
+          "name": "Default",
+          "snippet": "const Default = () => (\n  <div className=\"sample-page\">\n    <Header\n      navigation={[\n        { label: 'Overview', url: '#welcome' },\n        { label: 'The challenge', url: '#problem' },\n        { label: 'The benefits', url: '#benefits' },\n        { label: 'How it works', url: '#how-it-works' },\n        { label: 'Get in touch', url: '#contact' },\n      ]}\n    />\n\n    <HeroBanner\n      title=\"Why have a design system?\"\n      content=\"A shared foundation for more consistent, accessible and efficient digital experiences.\"\n      image={imageLandscape}\n      imageAlt={imageAlt}\n    />\n\n    <main className=\"sample-page__main\">\n      <ImageWithText\n        image={imageSquare}\n        imageAlt={imageAlt}\n        title=\"A shared foundation for digital work\"\n        content={\n          <>\n            <p>A design system brings reusable interface components, design decisions and guidance together in one place. It gives designers, developers and content teams a common language for creating and improving digital services.</p>\n            <p>Whether you manage one website or a portfolio of products, a design system helps your teams deliver experiences that feel coherent and work well for the people who use them.</p>\n          </>\n        }\n      />\n\n      <Text>\n        <h2>What happens without one?</h2>\n        <p>As products and teams grow, interface decisions are often repeated in different places. Small differences accumulate, and even straightforward changes can take longer than they should.</p>\n        <ul>\n          <li>Similar patterns are designed and built more than once.</li>\n          <li>Visual and interaction choices vary between pages or products.</li>\n          <li>Accessibility and responsive behaviour are handled inconsistently.</li>\n          <li>Teams spend time resolving the same questions instead of improving the experience.</li>\n        </ul>\n\n        <h2>What a design system makes possible</h2>\n        <h3>Consistency people can rely on</h3>\n        <p>Shared components and clear guidance make familiar patterns behave and look consistently across your digital services. That makes experiences easier to understand and strengthens trust in your organisation.</p>\n        <h3>More time for meaningful work</h3>\n        <p>Teams can start with proven patterns instead of rebuilding common elements. Designers and developers can focus more of their effort on the needs that make each service unique.</p>\n        <h3>Accessibility built into the process</h3>\n        <p>Accessible defaults and documented interaction patterns help teams make inclusive choices from the beginning, rather than relying on late fixes.</p>\n        <h3>Changes that scale</h3>\n        <p>When a shared component or standard improves, teams have a clear path to apply that improvement wherever it is used. Maintenance becomes more predictable as products evolve.</p>\n\n        <h2>A system your teams can use and grow</h2>\n        <p>A useful design system is more than a component library. It combines foundations such as typography, colour and spacing with tested components, accessibility guidance and practical documentation.</p>\n        <p>Teams can contribute as they learn, while agreed ownership and review keep the system dependable. Start with the patterns that will make the biggest difference, then expand in response to real needs.</p>\n        <p>The result is a shared resource that supports good decisions without making every website or service look and work exactly the same.</p>\n\n        <h2>Start a conversation</h2>\n        <p>Every organisation has different users, services and constraints. A good first step is understanding where a shared design system could make the biggest difference.</p>\n        <h2 className=\"heading heading--xs\">Mark Conroy</h2>\n        <p>Get in touch at <a href=\"mailto:info@the-confident.com\">info@the-confident.com</a> to discuss your design system.</p>\n      </Text>\n    </main>\n\n  </div>\n);"
+        }
+      ],
+      "import": "import { Header, HeroBanner, ImageWithText, Text } from 'tcdl-ds';"
+    }
+  },
+  "meta": {
+    "docgen": "react-docgen",
+    "durationMs": 176
+  }
+}

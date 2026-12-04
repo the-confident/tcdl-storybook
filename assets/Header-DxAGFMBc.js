@@ -1,0 +1,7 @@
+import{n as e}from"./rolldown-runtime-DkW27tQK.js";import{t}from"./jsx-runtime-DeHZSEgm.js";import{n,t as r}from"./logo-white-text-Dq_xqtxt.js";var i,a,o,s;function c(){return(c=e((()=>{r(),i=t(),a=(0,i.jsx)(`a`,{href:`/`,target:`_self`,children:(0,i.jsx)(`img`,{src:n,alt:`The Confident`})}),o=[{label:`About Us`,url:`/`},{label:`What We Do`,url:`/`},{label:`Case Studies`,url:`/#`},{label:`Blog`,url:`/#`},{label:`Contact Us`,url:`/#`}],s=({logo:e=a,navigation:t=o,topContent:n})=>(0,i.jsx)(`div`,{className:`tcdl-ds tcdl-ds--header`,children:(0,i.jsx)(`header`,{className:`header`,children:(0,i.jsx)(`div`,{className:`container padding-horizontal`,children:(0,i.jsxs)(`div`,{className:`header__inner`,children:[(0,i.jsx)(`div`,{className:`header__logo`,children:e}),(0,i.jsx)(`nav`,{className:`header__nav`,children:(0,i.jsx)(`ul`,{children:t.map(({label:e,url:t})=>(0,i.jsx)(`li`,{children:(0,i.jsx)(`a`,{href:t,target:`_self`,children:e})},`${e}-${t}`))})})]})})})}),s.__docgenInfo={description:``,methods:[],displayName:`Header`,props:{logo:{defaultValue:{value:`<a href="/" target="_self"><img src={logoImage} alt="The Confident" /></a>`,computed:!1},required:!1},navigation:{defaultValue:{value:`[
+  { label: 'About Us', url: '/' },
+  { label: 'What We Do', url: '/' },
+  { label: 'Case Studies', url: '/#' },
+  { label: 'Blog', url: '/#' },
+  { label: 'Contact Us', url: '/#' },
+]`,computed:!1},required:!1}}}})))()}export{o as n,c as r,s as t};

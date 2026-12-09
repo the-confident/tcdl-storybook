@@ -1,0 +1,6 @@
+import{n as e}from"./rolldown-runtime-DkW27tQK.js";import{i as t,r as n}from"./react-DgcDcpNt.js";import{t as r}from"./jsx-runtime-DeHZSEgm.js";import{c as i,n as a,s as o}from"./blocks-V_fm-kA9.js";import{n as s,r as c,t as l}from"./text.stories-A5mAggNL.js";function u(e){let n={h1:`h1`,h2:`h2`,p:`p`,...t(),...e.components};return(0,f.jsxs)(f.Fragment,{children:[(0,f.jsx)(o,{of:c,name:`About this Component`}),`
+`,(0,f.jsx)(n.h1,{id:`text`,children:`Text`}),`
+`,(0,f.jsx)(n.p,{children:`These examples show how common content elements appear within a content area. Use semantic HTML for paragraphs, quotations, tables and lists so the content remains clear and accessible.`}),`
+`,(0,f.jsx)(n.p,{children:`The examples use the design system's default body typography. Blockquotes and tables receive their presentation from the global styles, while the text wrapper separates each example section.`}),`
+`,(0,f.jsx)(n.h2,{id:`text-examples`,children:`Text examples`}),`
+`,(0,f.jsx)(a,{of:l})]})}function d(e={}){let{wrapper:n}={...t(),...e.components};return n?(0,f.jsx)(n,{...e,children:(0,f.jsx)(u,{...e})}):u(e)}var f;function p(){return(p=e((()=>{f=r(),n(),i(),s()})))()}p();export{d as default};

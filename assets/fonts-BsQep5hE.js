@@ -1,0 +1,5 @@
+import{n as e}from"./rolldown-runtime-DkW27tQK.js";import{i as t,r as n}from"./react-DgcDcpNt.js";import{t as r}from"./jsx-runtime-DeHZSEgm.js";import{c as i,n as a,s as o}from"./blocks-V_fm-kA9.js";import{n as s,r as c,t as l}from"./fonts.stories-sst27m2d.js";function u(e){let n={code:`code`,h1:`h1`,h2:`h2`,p:`p`,...t(),...e.components};return(0,f.jsxs)(f.Fragment,{children:[(0,f.jsx)(o,{of:s,name:`About this Component`}),`
+`,(0,f.jsx)(n.h1,{id:`fonts`,children:`Fonts`}),`
+`,(0,f.jsxs)(n.p,{children:[`The design system uses Cormorant for display text, Cabin for body text, and JetBrains Mono for code. These font families are available through the `,(0,f.jsx)(n.code,{children:`--tcdl-font-display`}),`, `,(0,f.jsx)(n.code,{children:`--tcdl-font-body`}),`, and `,(0,f.jsx)(n.code,{children:`--tcdl-font-mono`}),` CSS custom properties.`]}),`
+`,(0,f.jsx)(n.h2,{id:`specimens`,children:`Specimens`}),`
+`,(0,f.jsx)(a,{of:l})]})}function d(e={}){let{wrapper:n}={...t(),...e.components};return n?(0,f.jsx)(n,{...e,children:(0,f.jsx)(u,{...e})}):u(e)}var f;function p(){return(p=e((()=>{f=r(),n(),i(),c()})))()}p();export{d as default};

@@ -1,5 +1,0 @@
-import{n as e}from"./rolldown-runtime-DkW27tQK.js";import{i as t,r as n}from"./react-Deab9p2k.js";import{t as r}from"./jsx-runtime-DeHZSEgm.js";import{c as i,n as a,s as o}from"./blocks-B2hSAQD2.js";import{n as s,r as c,t as l}from"./quote.stories-CCLshHOC.js";function u(e){let n={h1:`h1`,h2:`h2`,p:`p`,...t(),...e.components};return(0,f.jsxs)(f.Fragment,{children:[(0,f.jsx)(o,{of:c,name:`About this Component`}),`
-`,(0,f.jsx)(n.h1,{id:`quote`,children:`Quote`}),`
-`,(0,f.jsx)(n.h2,{id:`implementation-status`,children:`Implementation status`}),`
-`,(0,f.jsx)(n.p,{children:`The quote component is implemented. It supports quote text, an optional author and position, and an optional background color.`}),`
-`,(0,f.jsx)(a,{of:l})]})}function d(e={}){let{wrapper:n}={...t(),...e.components};return n?(0,f.jsx)(n,{...e,children:(0,f.jsx)(u,{...e})}):u(e)}var f;function p(){return(p=e((()=>{f=r(),n(),i(),s()})))()}p();export{d as default};
